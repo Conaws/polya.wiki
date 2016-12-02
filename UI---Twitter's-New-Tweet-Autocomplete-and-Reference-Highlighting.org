@@ -1,0 +1,22 @@
+* Challenge: A Twitter Style Form Field, with Autocomplete and Reference Highlighting
+
+** Problem:
+
+In the New Tweet form on Twitter, when you type the @ symbol, an autocomplete/typeahead widget appears, allowing you to select from a set of usernames.  When you type the # symbol, a similar list appears based on possible hashtags.  Hitting the arrow keys will let you select from these options, enter or tab will put the text in your form, but the text that is part of a reference appears different from normal text.
+
+How would you build this?
+
+[[https://github.com/Conaws/polya/blob/master/Examples/twitter-autocomplete.gif|alt=octocat]]
+
+
+*** Components
+
+**** Typeahead autocompletion
+**** Parsing the input text for an @ or # symbol followed by another character
+**** Displaying the reference different from the rest of the field
+
+
+*** Constraints
+**** Without using Content-Editable
+
+
