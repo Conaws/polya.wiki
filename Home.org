@@ -8,22 +8,22 @@ If you'd like to see problems made with a certain library, just put a section he
 
 If you have a challenge and want help turning it into a word problem, or breaking it into suggested components
 
-Bonus
 
-# UI Components
+* UI Components
 
-## Todo List
-### Filtering Visible Items
-### Adding an Item
-### Checking off an Item as Done
-
+** Todo List
+*** Filtering Visible Items
+*** Adding an Item
+*** Checking off an Item as Done
 
 
-# Sass Patterns (ht @bhauman)
 
-## Form Validation
+* Sass Patterns (ht @bhauman)
 
-## Authentication
+** Form Validation
 
-### Login via OAuth
+** Authentication
+
+*** Login via OAuth
+
 
